@@ -1,0 +1,35 @@
+# macOS metadata
+.DS_Store
+._*
+
+# Generated native applications and build caches
+*.app/
+.build.noindex/
+.her-archive-build-*.noindex/
+.qa.noindex/
+build/
+module-cache/
+__pycache__/
+*.py[cod]
+
+# Local tests, exports, and release artifacts
+QA/
+Installer/
+outputs/
+dist/
+*.zip
+*.dmg
+*.partial
+*-完整备份-*.json
+
+# Local credentials and signing material
+.env
+.env.*
+*.p12
+*.p8
+*.mobileprovision
+*.provisionprofile
+
+# Local editor state
+.vscode/
+.idea/

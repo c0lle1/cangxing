@@ -1,0 +1,40 @@
+{
+  "description": "Official upstream license texts. Blob SHAs identify the fetched upstream files; vendor-sha256.txt identifies bundled distribution assets.",
+  "licenses": [
+    {
+      "file": "tesseract-js-LICENSE.txt",
+      "source_url": "https://github.com/naptha/tesseract.js/blob/master/LICENSE.md",
+      "upstream_blob_sha": "8dada3edaf50dbc082c9a125058f25def75e625a"
+    },
+    {
+      "file": "tesseract-js-core-LICENSE.txt",
+      "source_url": "https://github.com/naptha/tesseract.js-core/blob/master/LICENSE",
+      "upstream_blob_sha": "8f71f43fee3f78649d238238cbde51e6d7055c82"
+    },
+    {
+      "file": "tessdata-LICENSE.txt",
+      "source_url": "https://github.com/tesseract-ocr/tessdata/blob/main/LICENSE",
+      "upstream_blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+    },
+    {
+      "file": "regenerator-runtime-LICENSE.txt",
+      "source_url": "https://github.com/meta/regenerator/blob/main/LICENSE",
+      "upstream_blob_sha": "cde61b6c53dda799b707ddf13c067fada5140acf"
+    },
+    {
+      "file": "buffer-LICENSE.txt",
+      "source_url": "https://github.com/feross/buffer/blob/master/LICENSE",
+      "upstream_blob_sha": "83f0736f35d3f57a1d10e7d48b5bb81df2a2fcc9"
+    },
+    {
+      "file": "ieee754-LICENSE.txt",
+      "source_url": "https://github.com/feross/ieee754/blob/master/LICENSE",
+      "upstream_blob_sha": "5aac82c78c2d9982865f4432ab6a9b5d77aa9245"
+    },
+    {
+      "file": "zlib-js-LICENSE.txt",
+      "source_url": "https://github.com/imaya/zlib.js/blob/develop/LICENSE",
+      "upstream_blob_sha": "489fd6451c24e2b680fc7f7ebd4e1babc6f1ac57"
+    }
+  ]
+}
